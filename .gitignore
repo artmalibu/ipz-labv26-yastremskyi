@@ -1,0 +1,16 @@
+# .NET / IDE
+**/bin/
+**/obj/
+.idea/
+.vs/
+.vscode/
+*.user
+*.suo
+*.DotSettings.user
+*.db-wal
+*.db-shm
+*.db-journal
+.DS_Store
+Thumbs.db
+__MACOSX/
+.env
