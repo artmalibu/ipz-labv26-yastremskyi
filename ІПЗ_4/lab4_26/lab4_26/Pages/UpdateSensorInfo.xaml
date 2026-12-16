@@ -1,0 +1,51 @@
+﻿<Window
+    Height="300"
+    Title="Update Sensor Info"
+    Width="400"
+    WindowStartupLocation="CenterScreen"
+    x:Class="lab4_26.Pages.UpdateSensorInfo"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Window.Resources>
+        <ResourceDictionary Source="../styles.xaml" />
+    </Window.Resources>
+
+    <Grid>
+        <StackPanel Margin="20">
+            <!--  Заголовок  -->
+            <TextBlock
+                FontSize="20"
+                FontWeight="Bold"
+                HorizontalAlignment="Center"
+                Margin="0,0,0,20"
+                Text="Оновити статус сенсору" />
+
+            <TextBlock Text="Введіть показання сенсору:" />
+            <TextBox
+                FontSize="16"
+                Margin="0,0,0,10"
+                Text="{Binding NewStatus, UpdateSourceTrigger=PropertyChanged}" />
+            <TextBlock Text="Чи сенсор функціонує?" />
+            <TextBox
+                FontSize="16"
+                Margin="0,0,0,10"
+                Text="{Binding IsOperational, UpdateSourceTrigger=PropertyChanged}" />
+
+            <!--  Кнопка для оновлення статусу  -->
+            <Button
+                Click="UpdateStatusButton_Click"
+                Content="Оновити статус"
+                HorizontalAlignment="Right"
+                Margin="0,10,0,0"
+                Width="150" />
+            <!--  Повідомлення про результат оновлення  -->
+            <TextBlock
+                FontSize="14"
+                Foreground="Green"
+                HorizontalAlignment="Center"
+                Margin="0,20,0,0"
+                Text="{Binding ResultMessage}" />
+        </StackPanel>
+    </Grid>
+</Window>

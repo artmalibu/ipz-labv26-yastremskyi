@@ -1,0 +1,11 @@
+@startuml
+start
+:Відкрити UpdateSensorInfo;
+:Ввести ціле число та true/false;
+if (Значення коректні?) then (так)
+:Надіслати update_status, оновити тривогу;
+else (ні)
+:Показати помилку введення;
+endif
+stop
+@enduml

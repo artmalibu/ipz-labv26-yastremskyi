@@ -1,0 +1,53 @@
+﻿<Window
+    Height="450"
+    Title="ViewInfo"
+    Width="400"
+    WindowStartupLocation="CenterScreen"
+    mc:Ignorable="d"
+    x:Class="lab4_26.Pages.ViewInfo"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Window.Resources>
+        <ResourceDictionary Source="../styles.xaml" />
+    </Window.Resources>
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" Margin="20">
+            <TextBlock
+                FontSize="20"
+                FontWeight="Bold"
+                Text="Sensor Name:" />
+            <TextBlock
+                FontSize="20"
+                Margin="0,0,0,20"
+                Text="{Binding Name}" />
+
+            <TextBlock
+                FontSize="20"
+                FontWeight="Bold"
+                Text="Sensor Category:" />
+            <TextBlock
+                FontSize="20"
+                Margin="0,0,0,20"
+                Text="{Binding Category}" />
+
+            <TextBlock
+                FontSize="20"
+                FontWeight="Bold"
+                Text="Sensor Place:" />
+            <TextBlock
+                FontSize="20"
+                Margin="0,0,0,30"
+                Text="{Binding Place}" />
+        </StackPanel>
+
+        <Button
+            Click="Close"
+            Content="Close"
+            HorizontalAlignment="Center"
+            Margin="0,0,0,30"
+            VerticalAlignment="Bottom"
+            Width="100" />
+    </Grid>
+</Window>

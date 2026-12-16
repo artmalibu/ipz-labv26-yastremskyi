@@ -1,0 +1,22 @@
+@startuml
+left to right direction
+actor "Оператор" as A
+rectangle "Варіанти використання клієнта" {
+usecase "Переглянути список датчиків" as U0
+usecase "Переглянути відомості про датчик" as U1
+usecase "Переглянути показник і працездатність" as U2
+usecase "Додати датчик" as U3
+usecase "Редагувати відомості" as U4
+usecase "Оновити стан датчика" as U5
+usecase "Видалити датчик" as U6
+usecase "Переглянути повідомлення про тривогу" as U7
+}
+A -- U0
+A -- U1
+A -- U2
+A -- U3
+A -- U4
+A -- U5
+A -- U6
+A -- U7
+@enduml

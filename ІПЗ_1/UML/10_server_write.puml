@@ -1,0 +1,11 @@
+@startuml
+start
+:Прийняти команду create/update/delete/update_status;
+:Перевірити параметри та виконати SQL;
+if (Запис успішно змінено?) then (так)
+:Повернути ok=true та Id за потреби;
+else (ні)
+:Повернути ok=false і опис помилки;
+endif
+stop
+@enduml

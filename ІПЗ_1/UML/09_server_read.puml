@@ -1,0 +1,11 @@
+@startuml
+start
+:Прийняти TCP-запит;
+:Розібрати JSON і виконати SELECT;
+if (Команда та дані коректні?) then (так)
+:Сформувати JSON з даними;
+else (ні)
+:Повернути ok=false і опис помилки;
+endif
+stop
+@enduml

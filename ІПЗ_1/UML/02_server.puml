@@ -1,0 +1,20 @@
+@startuml
+left to right direction
+actor "WPF-клієнт" as A
+rectangle "Варіанти використання сервера" {
+usecase "Отримати категорії та список" as U0
+usecase "Отримати стан датчика" as U1
+usecase "Створити запис" as U2
+usecase "Оновити опис або стан" as U3
+usecase "Видалити запис" as U4
+usecase "Проаналізувати показники" as U5
+usecase "Повернути повідомлення про тривогу" as U6
+}
+A -- U0
+A -- U1
+A -- U2
+A -- U3
+A -- U4
+A -- U5
+A -- U6
+@enduml
